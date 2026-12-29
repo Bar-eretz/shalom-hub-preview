@@ -1,0 +1,20 @@
+{
+  "name": "Shalom Bar-Eretz — Causality, Speaking & Solutions",
+  "short_name": "Shalom Bar-Eretz",
+  "start_url": "/shalom-hub-preview/",
+  "display": "standalone",
+  "background_color": "#F3F1EC",
+  "theme_color": "#141618",
+  "icons": [
+    {
+      "src": "/shalom-hub-preview/favicon-48x48.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "src": "/shalom-hub-preview/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Contact: mailto:shalom.bareretz@gmail.com
+# [PLACEHOLDER: Replace with custom security email (e.g. solutions@shalombareretz.com) once domain is live]
+Encryption: [PLACEHOLDER: https://shalombareretz.com/pgp-key.txt]
+Preferred-Languages: en, he
+Canonical: https://shalombareretz.com/.well-known/security.txt
+Expires: 2027-12-29T00:00:00.000Z
