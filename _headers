@@ -11,3 +11,9 @@
 
 /images/*
   Cache-Control: public, max-age=31536000, immutable
+
+/globe/textures/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/globe/causality-globe.js
+  Cache-Control: public, max-age=86400
